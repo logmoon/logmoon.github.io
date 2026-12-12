@@ -159,7 +159,7 @@ article tbody tr:hover {
 .hero {
     position: relative;
     overflow: hidden;
-    background: url('../assets/images/hero.gif');
+    background: url('../assets/images/hero.webp');
     background-position: bottom;
     background-size: cover;
     padding: 96px 20px;
